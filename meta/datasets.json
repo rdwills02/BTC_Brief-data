@@ -1,0 +1,23 @@
+{
+ "datasets": {
+  "book": {
+   "cadenceVersion": "c5dd3f018-567",
+   "captureId": "20261219T003117567Z-6c451e",
+   "codec": 1,
+   "files": 4,
+   "generationId": "20261219T003117567Z-6c451e",
+   "grid": 2,
+   "hashes": {
+    "book/cadence.json": "87be249f848669871692ec0aaa4e753c21ebfb21524eadaa6a89d5a4335d6462",
+    "book/coinbase/2026-12-19/1245.json.gz": "76ef3ff70209aec06f4e39b577d960715d5a6ddb99151927db5e61ce8e16d5a6",
+    "book/grids.json": "4cb168696ea47cad6713fd63fdec44eafcf291f6989e32d4c8519301c1d297b6",
+    "book/kraken/2026-12-19/1245.json.gz": "483eda97068420db8c02046b28ec2ae21655bc8196fc8916858182c7b2b3c9bb"
+   },
+   "observedAt": "2026-12-19T12:45:00.000Z",
+   "publishedFrom": "a19abe422704",
+   "schema": 2,
+   "version": "2026-12-19T12:45:00.000Z"
+  }
+ },
+ "schema": 1
+}
